@@ -1,0 +1,20 @@
+১৯. কাস্টমার অনুমোদিত Excess Percentage অনুসরণ করতে হবে।
+FT – ১%
+PVH – ৩%
+Columbia – ২%
+Basspro – ২%
+Khols – ৪%
+২০. Panel Replacement-এর কাজ প্রতিদিন করতে হবে এবং দায়বদ্ধতা শনাক্ত করার জন্য ৩টি পৃথক ফাইল সংরক্ষণ করতে হবে। দায়বদ্ধতার ক্ষেত্রগুলো হলো:
+Cutting
+Sewing
+Fabric Supplier
+২১. Cutter Man, Lay Team এবং Staff-দের দৈনিক/সাপ্তাহিক Performance Evaluation Sheet তৈরি করতে হবে। এখানে Quality এবং Production Performance বিবেচনা করতে হবে।
+২২. প্রতিটি লাইনের বিপরীতে Cutting WIP ন্যূনতম ২ দিনের থাকতে হবে এবং তা নিয়মিত বজায় রাখতে হবে।
+২৩. Bundle Size সর্বোচ্চ ৩০ পিসের মধ্যে রাখতে হবে।
+
+২৪. যেসব স্টাইলের Fabric Closing সম্পন্ন হবে, সেগুলোর রিপোর্ট প্রস্তুত করে Store-এ হস্তান্তর করতে হবে। Fabric Closing Report-এ GM Operation-এর স্বাক্ষর নিতে হবে।
+২৫. Planning Team/AGM-এর পূর্বানুমোদন বা অফিসিয়াল সিদ্ধান্ত ছাড়া কোনো লাইনের Allocation বা Style পরিবর্তন করা যাবে না।
+২৬. Production Line-এ কোনো ধরনের বিলম্ব এড়াতে Planning এবং Store বিভাগের সঙ্গে প্রতিদিন মিটিং করতে হবে।
+২৭. পূর্বানুমোদন বা আনুষ্ঠানিক নিশ্চিতকরণ ছাড়া ঘাটতি পূরণের জন্য অন্য PO-এর Materials ব্যবহার করা যাবে না। Merchandising বিভাগ থেকে আনুষ্ঠানিকভাবে যোগাযোগ করতে হবে এবং GM Operation-কে বিষয়টি জানাতে হবে।
+শুভেচ্ছান্তে,
+সামান
